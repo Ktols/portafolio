@@ -1,0 +1,51 @@
+# Archivos del Sistema Operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# Node (si decides usar build tools más adelante)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Backups
+*.bak
+*.backup
+*~
+
+# Archivos compilados (si usas preprocesadores)
+*.css.map
+*.js.map
+
+# Carpetas de distribución (si usas build tools)
+dist/
+build/
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
